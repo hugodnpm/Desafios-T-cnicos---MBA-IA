@@ -1,0 +1,10 @@
+def info_menu():
+    print()
+    print("╔══════════════════════════════════════════════╗")
+    print("║        🔍 Chat RAG — Consulta de PDFs        ║")
+    print("║       MBA Engenharia de Software com IA      ║")
+    print("╠══════════════════════════════════════════════╣")
+    print("║  Comandos:                                   ║")
+    print("║    'sair'  → encerra o programa              ║")
+    print("╚══════════════════════════════════════════════╝")
+    print()
