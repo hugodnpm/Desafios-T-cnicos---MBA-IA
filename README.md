@@ -1,6 +1,15 @@
-**Desafio Técnico #01 — MBA em Engenharia de Software com IA | Full Cycle**  
-**Assunto:** Ingestão e Busca Semântica com LangChain e Postgres
+# Desafio Técnico #01 — MBA em Engenharia de Software com IA | Full Cycle
+
+**Assunto:** Ingestão e Busca Semântica com LangChain e Postgres  
 **Autor:** Hugo Carvalho
+
+---
+
+## 🎯 Objetivo do Desafio
+
+Desenvolver um software capaz de:
+1.  **Ingestão:** Ler um arquivo PDF e salvar suas informações em um banco de dados PostgreSQL com extensão **pgVector**.
+2.  **Busca:** Permitir que o usuário faça perguntas via **linha de comando (CLI)** e receba respostas baseadas apenas no conteúdo do PDF.
 
 ---
 
