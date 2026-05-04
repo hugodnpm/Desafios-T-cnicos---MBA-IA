@@ -1,4 +1,5 @@
 **Desafio Técnico #01 — MBA em Engenharia de Software com IA | Full Cycle**  
+**Assunto:** Ingestão e Busca Semântica com LangChain e Postgres
 **Autor:** Hugo Carvalho
 
 ---
